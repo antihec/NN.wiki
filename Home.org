@@ -1,7 +1,7 @@
 * Code
 
-+=START_SRC json
+#+BEGIN_SRC json
 {
   "Test": "1";
 }
-+=END_SRC
+#+END_SRC
